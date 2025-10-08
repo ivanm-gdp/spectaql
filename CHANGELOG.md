@@ -1,3 +1,30 @@
+### 3.0.5
+  - Fix CVEs in tmp and on-headers packages. https://github.com/anvilco/spectaql/pull/1056 Thanks @vavsab
+
+### 3.0.4
+  - Add cheerio load option to strip out some high-level DOM tags. https://github.com/anvilco/spectaql/pull/1044 Thanks @bitfehler
+  - Dependency updates on a few vendor packages
+
+### 3.0.3
+  - Fixed typos. https://github.com/anvilco/spectaql/pull/1002 Thanks @kianmeng
+  - Dependency updates
+
+### 3.0.2
+  - Pinned `cheerio@1.0.0-rc.12`
+  - Fixed SCSS deprecation warning
+
+### 3.0.1
+  - Added `ensure-npm` developer script
+  - Dependency updates
+
+### 3.0.0
+  - BREAKING CHANGE: Drops support for Node 14
+  - Adds support for Node 20 and Node 22
+  - Dependency updates (mainly a CVE fix)
+
+### 2.3.1
+  - Dependency updates
+
 ### 2.3.0
   - Support Logo and Favicon Base64 embedding, as well as URL specification. https://github.com/anvilco/spectaql/issues/807
 
@@ -58,7 +85,7 @@
   - `config` yaml will have environment variable substitution performed.
   - `config` yaml can now be specified as a CLI option (`-c` or `--config`), instead of only as the first argument.
   - Themes written as ESM/`.mjs` modules are now supported.
-  - BREAKING CHANGE: Accessibility improvements for `<h>` tags deeper than `<h6>` using the `aria-level` attribute.  
+  - BREAKING CHANGE: Accessibility improvements for `<h>` tags deeper than `<h6>` using the `aria-level` attribute.
   - `embeddable`, `oneFile` and `targetDir` are now options that can be specified in the config yaml (previously was only CLI).
   - `targetDir` can be set to `null` in order to not write any output to a user directory.
   - BREAKING CHANGE: `headers` CLI option is now `-H` instead of `-A`
@@ -141,7 +168,7 @@
 
 ### 1.2.0
 
-- Added a `custom.scss` file to the default theme to allow for simple theme customizations to easily get ohter CSS updates.
+- Added a `custom.scss` file to the default theme to allow for simple theme customizations to easily get other CSS updates.
 - Added a `logoMaxHeightPx` option to set the logo's `max-height` property.
 - Added `scrollPaddingTopPx` option to set the `scroll-padding-top` property for when there's a Nav bar situation.
 
@@ -196,7 +223,7 @@
 ### 1.0.8
 
 - Add support for query name strategies. https://github.com/anvilco/spectaql/pull/282
-- Bug fix: support examples from metatdata for Scalars. https://github.com/anvilco/spectaql/pull/283
+- Bug fix: support examples from metadata for Scalars. https://github.com/anvilco/spectaql/pull/283
 - Bug fix: `themeDir` from CLI support. https://github.com/anvilco/spectaql/pull/284
 - Bug fix: Reference interpolation. https://github.com/anvilco/spectaql/pull/285
 
@@ -224,7 +251,7 @@ Some notable additions/enhancements to `1.0.0` are:
 - When used in a `node` project, there are a few more exports now:
   - `run`: same as the default export that will build everything if you pass it sane options.
   - `parseCliOptions`: used to parse the CLI arguments into sane arguments to be passed to `run`.
-  - `loadData`: bascially does all the processing that SpectaQL would do with gathering and processing the data right up to the point where SpectaQL would start to generate the HTML, etc.
+  - `loadData`: basically does all the processing that SpectaQL would do with gathering and processing the data right up to the point where SpectaQL would start to generate the HTML, etc.
   - `buildSchemas`: Does a bit less than `loadData` in that it will take the provided options and return an augmented Introspection Query Response as well as a GraphQL Schema instance.
   - Choose from several built-in "themes", tweak the default theme, or completely change things up with your own theme! See the [/examples/themes/README.md][themes-readme] for more.
 
